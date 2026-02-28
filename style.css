@@ -1,0 +1,46 @@
+body {
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #00ff41; /* Verde Matrix */
+    font-family: Arial, sans-serif;
+}
+
+.converter-container {
+    border: 2px solid #00ff41;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00ff41; /* Brilho Neon */
+    text-align: center;
+}
+
+input, select, button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #00ff41;
+    color: #00ff41;
+    border-radius: 5px;
+}
+
+button {
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #00ff41;
+    color: black;
+    box-shadow: 0 0 20px #00ff41;
+}
+
+#resultadoContainer {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    text-shadow: 0 0 5px #00ff41;
+}

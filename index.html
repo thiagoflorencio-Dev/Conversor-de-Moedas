@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter-container">
+        <h2>Moeda Neon</h2>
+        
+        <input type="number" id="valorReais" placeholder="R$ Valor em Real">
+
+        <select id="moedaSelecionada">
+            <option value="USD">Dólar Americano</option>
+            <option value="EUR">Euro</option>
+            <option value="BTC">Bitcoin</option>
+        </select>
+
+        <button id="botaoConverter">Converter Agora</button>
+
+        <div id="resultadoContainer">
+            <p id="valorConvertido">---</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
