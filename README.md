@@ -4,8 +4,7 @@ Este é um projeto de conversor de moedas em tempo real, desenvolvido para prati
 
 ## 🚀 Demonstração
 
-Você pode visualizar o projeto online aqui: 
-[https://thtigas.github.io/Conversao-De-Moeda/](https://thtigas.github.io/Conversao-De-Moeda/)
+> **Visualizar Projeto:** (https://thiagoflorencio-Dev.github.io/Conversor-de-Moedas/)
 
 
 ## 🛠️ Tecnologias Utilizadas
@@ -29,4 +28,4 @@ Você pode visualizar o projeto online aqui:
 
 1. Clone o repositório:
    ```bash
-   git clone [https://thtigas.github.com/Conversao-De-Moeda/.git](https://thtigas.github.com/Conversao-De-Moeda/.git)
+   git clone [https://github.com/thiagoflorencio-Dev/Conversor-de-Moedas.git](https://github.com/thiagoflorencio-Dev/Conversor-de-Moedas.git)
